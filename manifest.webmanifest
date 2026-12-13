@@ -1,0 +1,21 @@
+{
+  "name": "Trio Desk",
+  "short_name": "Trio",
+  "description": "Claude · GPT · Gemini를 한 화면에서 동시에 쓰는 AI 업무 데스크",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "background_color": "#030a0c",
+  "theme_color": "#030a0c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "새 대화", "url": "./#new" }
+  ]
+}
